@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Vídeo com Som de Fundo</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: #000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+    video {
+      max-width: 100%;
+      height: auto;
+      pointer-events: none; /* impede interação com o vídeo */
+    }
+    audio {
+      display: none; /* oculta o player de áudio */
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Vídeo sem controles nem tempo -->
+  <video src="trailer.mp4" autoplay muted loop></video>
+
+  <!-- Som de fundo invisível -->
+  <audio src="fundo.mp3" autoplay loop></audio>
+
+</body>
+</html>
